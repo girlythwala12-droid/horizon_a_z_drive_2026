@@ -1,0 +1,6 @@
+{
+  "name": "Horizon A-Z Drive",
+  "description": "Open-world 3D driving and car customization game featuring 26 A-Z vehicles, full visual and engine tuning, interactive doors and tailgate, buyable houses and businesses, lane GPS map, manual/automatic gears with clutch, and live multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
